@@ -1,4 +1,16 @@
 package mid;
+
+class Item {
+char key;
+int value;
+Item next;
+Item prev;
+public Item(char k, int v){
+this.key = k;
+this.value = v;
+}
+}
+
 void insert( char k, int v ){
    int idx=hash(k);
    item a=new item(k,v);
