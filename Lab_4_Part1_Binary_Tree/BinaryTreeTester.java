@@ -271,12 +271,12 @@ public class BinaryTreeTester {
     }
     
     private static boolean isArrEqual(Object[] arr1, Object[] arr2){
-      if(arr1.length!=arr2.length) return false;
-      else{
+    if(arr1.length!=arr2.length) return false;
+    else{
         for(int i=0; i<arr1.length; i++)
-          if( !Objects.equals(arr1[i],arr2[i]) ) return false;
+        if( !Objects.equals(arr1[i],arr2[i]) ) return false;
         return true;
-      }
+    }
     }
     
     private static void printArr(Object[] arr){

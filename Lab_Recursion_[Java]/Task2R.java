@@ -1,7 +1,7 @@
 import java.util.Arrays;
 import java.util.Random;
 
-public class Task2 {
+public class Task2R {
 
     // Task 2A: Print elements of an array using a loop
     public static void task2A(int[] arr) {

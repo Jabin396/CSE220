@@ -12,7 +12,7 @@ public class Task7 {
         return sum(root, 0); //remove this line once ready
     }
 
-    private static Integer sum(BTNode root,int level){
+    public static Integer sum(BTNode root,int level){
         if(root==null){
             return 0;
         }

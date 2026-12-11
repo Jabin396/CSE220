@@ -1,6 +1,6 @@
 import java.util.Random;
 
-public class Task3 {
+public class Task3R {
 
     // Task 3A: Print elements of a linked list using loop
     public static void task3A(Node head) {

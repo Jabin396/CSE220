@@ -1,4 +1,4 @@
-public class Task4 {
+public class Task4R {
 
     // Task 4A: Print elements of linked list in reverse order using recursion
     public static void task4A_recursive(Node head) {

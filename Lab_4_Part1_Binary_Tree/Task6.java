@@ -16,7 +16,7 @@ public class Task6 {
         return sum(root.left)-sum(root.right);
     }
 
-    private  static Integer sum(BTNode root){
+    public static Integer sum(BTNode root){
         if (root==null){
             return 0;
         }

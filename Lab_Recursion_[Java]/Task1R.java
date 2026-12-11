@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Task1 {
+public class Task1R {
 
     // Task 1A: Print numbers from 1 to 10 using a loop
     public static void task1A() {

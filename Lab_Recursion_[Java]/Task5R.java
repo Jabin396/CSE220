@@ -1,4 +1,4 @@
-public class Task5 {
+public class Task5R {
 
     // Task 5A: Return max value in linked list recursively
     public static int findMax_recursive(Node head) {
